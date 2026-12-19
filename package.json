@@ -1,0 +1,12 @@
+{
+  "name": "surah-al-alaq-sudais",
+  "version": "1.0.0",
+  "private": true,
+  "description": "سورة العلق بصوت الشيخ عبد الرحمن السديس",
+  "scripts": {
+    "render": "node render.cjs",
+    "proof": "node render.cjs --proof"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "@napi-rs/canvas": "0.1.100" }
+}

@@ -1,0 +1,4 @@
+node_modules/
+output/frame-*.png
+.DS_Store
+*.log
